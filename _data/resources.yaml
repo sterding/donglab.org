@@ -1,0 +1,118 @@
+- title: BRAINcode
+  category: Data
+  link: https://www.humanbraincode.org/
+  image: images/resources/braincode.png
+  description: Explore gene expression, noncoding transcripts, and regulatory variation in human dopamine neurons.
+  buttons:
+    - type: website
+      text: Website
+      link: https://www.humanbraincode.org/
+    - type: source
+      text: GitHub
+      link: https://github.com/sterding/BRAINcode
+    - type: paper
+      text: Publication
+      link: https://doi.org/10.1038/s41593-018-0223-0
+
+- title: SLC Atlas
+  category: Data
+  link: https://slc.yalepages.org/
+  image: images/resources/slc.png
+  description: Explore solute carrier genes across expression, conservation, genomic context, and protein structure.
+  buttons:
+    - type: website
+      text: Website
+      link: https://slc.yalepages.org/
+    - type: source
+      text: GitHub
+      link: https://github.com/TheDongLab/AtlasForge
+
+- title: PD Brain Atlas
+  category: Data
+  link: https://pd5d.yale.edu/
+  image: images/resources/pd-brain-atlas.gif
+  description: Explore Parkinson's brain cell types, spatial organization, and multi-omics data across disease progression.
+  buttons:
+    - type: website
+      text: Website
+      link: https://pd5d.yale.edu/
+    - type: source
+      text: GitHub
+      link: https://github.com/TheDongLab/VizIt
+    - type: website
+      text: Documentation
+      link: https://pd5d.yale.edu/about
+
+- title: powerEQTL
+  category: Tools
+  link: https://cran.r-project.org/web/packages/powerEQTL/
+  image: publication/thumbnail/powereqtl.png
+  description: Calculate sample size and statistical power for bulk tissue and single-cell eQTL studies.
+  buttons:
+    - type: source
+      text: GitHub
+      link: https://github.com/sterding/powerEQTL
+    - type: website
+      text: R package
+      link: https://cran.r-project.org/web/packages/powerEQTL/
+    - type: website
+      text: Shiny app
+      link: https://bwhbioinfo.shinyapps.io/powerEQTL/
+    - type: paper
+      text: Publication
+      link: https://doi.org/10.1093/bioinformatics/btab385
+
+- title: Synorth
+  category: Tools
+  link: http://synorth.genereg.net/
+  image: images/resources/synorth.svg
+  description: Explore conserved synteny and long-range regulatory relationships across vertebrate genomes.
+  buttons:
+    - type: website
+      text: Website
+      link: http://synorth.genereg.net/
+    - type: paper
+      text: Publication
+      link: https://doi.org/10.1186/gb-2009-10-8-r86
+
+- title: EVscope
+  category: Tools
+  link: https://github.com/TheDongLab/EVscope
+  image: images/resources/evscope.png
+  description: Process extracellular vesicle total RNA-seq with quality control, RNA profiling, and reproducible reports.
+  buttons:
+    - type: source
+      text: GitHub
+      link: https://github.com/TheDongLab/EVscope
+    - type: paper
+      text: bioRxiv
+      link: https://doi.org/10.1101/2025.06.24.660984
+
+- title: VizIt
+  category: Tools
+  link: https://thedonglab.github.io/VizIt/
+  image: images/resources/vizit.png
+  description: Build interactive web portals to visualize single-cell, spatial, and other multi-omics datasets.
+  buttons:
+    - type: source
+      text: GitHub
+      link: https://github.com/TheDongLab/VizIt
+    - type: website
+      text: Documentation
+      link: https://thedonglab.github.io/VizIt/
+    - type: paper
+      text: Publication
+      link: https://arxiv.org/abs/2609.04658
+
+- title: AtlasForge
+  category: Tools
+  link: https://github.com/TheDongLab/AtlasForge
+  image: images/resources/atlasforge.png
+  description: Generate interactive gene-family atlases through automated data retrieval and analysis.
+  buttons:
+    - type: source
+      text: GitHub
+      link: https://github.com/TheDongLab/AtlasForge
+    - type: website
+      text: Python package
+      link: https://pypi.org/project/atlasforge/

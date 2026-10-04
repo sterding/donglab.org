@@ -17,6 +17,9 @@
 
   <div class="card-text">
     {% if include.title %}
+      {% if include.title_link == false %}
+        <strong class="card-title">{{ include.title }}</strong>
+      {% else %}
       <a
         {% if include.link %}
           href="{{ include.link | relative_url }}"
@@ -28,6 +31,7 @@
       >
         {{ include.title }}
     </a>
+      {% endif %}
     {% endif %}
 
     {% if include.subtitle %}
@@ -36,6 +40,14 @@
 
     {% if include.description %}
       {{ include.description | markdownify }}
+    {% endif %}
+
+    {% if include.buttons %}
+      <div class="card-links">
+        {% for button in include.buttons %}
+          {% include button.html type=button.type icon=button.icon text=button.text link=button.link tooltip=button.text style="bare" %}
+        {% endfor %}
+      </div>
     {% endif %}
 
     {% if include.tags or include.repo %}
