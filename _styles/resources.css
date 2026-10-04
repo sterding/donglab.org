@@ -1,0 +1,68 @@
+.resource-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  margin: 30px 0;
+}
+
+.resource-cards .card[data-style=small] {
+  width: 250px;
+  max-width: 100%;
+  margin: 0;
+}
+
+.resource-cards .card-image {
+  width: 100%;
+  background: white;
+}
+
+.resource-cards .card-image img {
+  height: 150px;
+  object-fit: contain;
+  padding: 20px;
+}
+
+.resource-cards .card-text {
+  flex: 1;
+  width: 100%;
+  text-align: center;
+  gap: 16px;
+}
+
+.resource-cards .card-text p {
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.resource-cards .card-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 12px;
+  margin-top: auto;
+}
+
+.resource-cards .button-wrapper {
+  margin: 0;
+}
+
+.resource-cards .button {
+  font-size: 0.85rem;
+}
+
+.education-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.education-title .tag {
+  font-size: 0.85rem;
+  font-weight: normal;
+}
+
+/*# sourceMappingURL=resources.css.map */
