@@ -17,7 +17,8 @@ permissions:
 
 jobs:
   build-site:
-    runs-on: ubuntu-latest
+    # Legacy Ruby dependencies fail to compile on newer Ubuntu toolchains.
+    runs-on: ubuntu-22.04
 
     steps:
       # for debugging

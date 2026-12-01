@@ -18,7 +18,8 @@ permissions:
 
 jobs:
   build-preview:
-    runs-on: ubuntu-latest
+    # Match the live build's compatible toolchain for legacy Ruby dependencies.
+    runs-on: ubuntu-22.04
 
     steps:
       # for debugging
