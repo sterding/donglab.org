@@ -1,7 +1,7 @@
 ---
 name: Yufei Shao
 image: images/headshots/yufei.jpeg
-role: Visiting Undergraduate
+role: vas
 links:
   email: yufei.shao@yale.edu
   github: shao-yf 
