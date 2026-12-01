@@ -80,6 +80,11 @@ Congratulations to our summer high-school intern **[Christopher Zhang](members/c
 {% endcapture %}
 {% include alert.html type="award" content=news01 %}
 
+{% capture news_apda %}
+**Dr. Dong** was invited by the [American Parkinson Disease Association](https://www.apdaparkinson.org/) (APDA) to share his research at the PD & Healthy Brain Aging Conference - Chinese Speaking Community. (11/12/2026)
+{% endcapture %}
+{% include alert.html type="award" content=news_apda %}
+
 {% capture news01 %}
 Welcome **Yufei Shao** joining the lab as a Visiting Undergraduate from Nanjing University! (10/1/2026) 
 {% endcapture %}
