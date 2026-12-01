@@ -74,6 +74,12 @@ We are a team of enthusiastic researchers that enjoy the marriage of genome rese
 {% include section.html %}
 
 ## News
+
+{% capture news01 %}
+Congratulations to our summer high-school intern **[Christopher Zhang](members/christopher-zhang.html)** for winning a Silver medal in the [2026 S.-T. Yau High School Science Award](https://www.yau-science-awards.org/bulletin/show-102058.html) for his work in [SLC atlas](https://slc.yalepages.org/)! (11/22/2026) 
+{% endcapture %}
+{% include alert.html type="award" content=news01 %}
+
 {% capture news01 %}
 Welcome **Yufei Shao** joining the lab as a Visiting Undergraduate from Nanjing University! (10/1/2026) 
 {% endcapture %}
