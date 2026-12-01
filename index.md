@@ -75,6 +75,11 @@ We are a team of enthusiastic researchers that enjoy the marriage of genome rese
 
 ## News
 
+{% capture news_ruifeng %}
+Congratulations to **Ruifeng Hu** on the acceptance of his manuscript, *"Multi-Omics Machine Learning Identifies a Blood Transcriptomic Signature of Parkinson’s Disease"*, by *npj Parkinson's Disease*! (12/1/2026)
+{% endcapture %}
+{% include alert.html type="award" content=news_ruifeng %}
+
 {% capture news01 %}
 Congratulations to our summer high-school intern **[Christopher Zhang](members/christopher-zhang.html)** for winning a Silver medal in the [2026 S.-T. Yau High School Science Award](https://www.yau-science-awards.org/bulletin/show-102058.html) for his work in [SLC atlas](https://slc.yalepages.org/)! (11/22/2026) 
 {% endcapture %}
